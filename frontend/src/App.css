@@ -182,3 +182,54 @@
     border-right-color: var(--border);
   }
 }
+/* --- Mobile Responsive Fix --- */
+@media (max-width: 600px) {
+  .container, .app, main {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 12px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+  }
+
+  h1 {
+    font-size: 28px !important;
+    text-align: center;
+  }
+
+  /* Input + Dropdown + Button ko neeche-neeche kar do */
+  form, .input-row, .add-task-form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  form input, form select, form button,
+  .input-row input, .input-row select, .input-row button {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 16px !important;
+    padding: 12px !important;
+    box-sizing: border-box;
+  }
+
+  /* Mood wala box */
+  .mood-box, .mood-card, .suggestion-box {
+    width: 100% !important;
+    padding: 14px !important;
+    box-sizing: border-box;
+  }
+
+  .mood-options, .mood-buttons {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 8px !important;
+  }
+
+  .mood-options button, .mood-buttons button {
+    font-size: 12px !important;
+    padding: 8px 4px !important;
+    white-space: normal !important;
+  }
+}
